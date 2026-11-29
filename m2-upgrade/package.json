@@ -7,6 +7,7 @@
     "test": "node --test test/"
   },
   "dependencies": {
-    "gridkit": "file:vendor/gridkit-1"
-  }
+    "gridkit": "file:vendor/gridkit-2"
+  },
+  "type": "module"
 }
