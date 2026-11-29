@@ -1,0 +1,12 @@
+{
+  "name": "m2-upgrade",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "route": "node src/cli.js maps/city.txt",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "gridkit": "file:vendor/gridkit-1"
+  }
+}
