@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neural Grid Courier Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Courier Portal</h1>
+  <p id="stats"></p>
+  <form id="new-job">
+    <input name="title" placeholder="Job title" required>
+    <input name="reward" type="number" min="0" placeholder="Reward" required>
+    <input name="district" placeholder="District" required>
+    <button>Post job</button>
+  </form>
+  <p id="error" role="alert"></p>
+  <ul id="jobs"></ul>
+  <script src="/app.js"></script>
+</body>
+</html>

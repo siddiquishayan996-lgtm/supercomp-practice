@@ -1,0 +1,9 @@
+{
+  "name": "m1-ruined-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/"
+  }
+}
